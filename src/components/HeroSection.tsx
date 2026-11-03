@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowRight, Sparkles, Droplets, Wind, Shield } from 'lucide-react';
+import { AnimatedShinyText } from './AnimatedShinyText';
 
 interface HeroSectionProps {
   onShopClick: () => void;
@@ -23,9 +24,10 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onShopClick }) => {
         <div className="grid grid-cols-1 md:grid-cols-12 items-start gap-6 pt-2">
           {/* Left: Giant MODERN */}
           <div className="md:col-span-7 lg:col-span-8">
-            <h1 className="font-anton text-7xl sm:text-8xl md:text-9xl lg:text-[11rem] leading-[0.85] tracking-tight text-[#EB450E] uppercase select-none">
-              MODERN
-            </h1>
+            <AnimatedShinyText
+              text="MODERN"
+              className="font-anton text-7xl sm:text-8xl md:text-9xl lg:text-[11rem] leading-[0.85] tracking-tight uppercase select-none cursor-default"
+            />
           </div>
 
           {/* Right: Product Microcopy */}

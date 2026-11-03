@@ -96,7 +96,7 @@ export const BrandStoryBanner: React.FC<BrandStoryBannerProps> = ({ onShopClick 
               <ul className="text-xs text-[#504718] font-mono-code space-y-1.5 pt-2">
                 <li className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-3.5 h-3.5 text-[#EB450E]" />
-                  <span>Fecho traseiro em metal fosco anti-ferrugem</span>
+                  <span>Fecho traseiro regulável</span>
                 </li>
                 <li className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-3.5 h-3.5 text-[#EB450E]" />

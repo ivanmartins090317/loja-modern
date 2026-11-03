@@ -170,7 +170,7 @@ export const ProductLookbookGrid: React.FC<ProductLookbookGridProps> = ({
 
                 <div className="relative z-10 pt-16">
                   <span className="font-anton text-2xl sm:text-3xl tracking-wider text-white uppercase block drop-shadow-md">
-                    FECHO METÁLICO & ILHOSES
+                    FECHO REGULÁVEL & ILHOSES
                   </span>
                   <p className="text-xs text-neutral-300 font-light mt-0.5 drop-shadow-xs">
                     Fita de nylon reforçada com fivela milimétrica de engate seguro.
