@@ -4,6 +4,8 @@ import { motion } from 'motion/react';
 import { Product } from '../types/index.ts';
 import { COLORWAYS_LIST } from '../data/products.ts';
 
+const DARK_SWATCH_HEXES = ['#131313', '#6F7A3A'];
+
 interface FeatureLooksSectionProps {
   onSelectProduct: (product: Product) => void;
   featuredProduct: Product;
@@ -23,10 +25,10 @@ export const FeatureLooksSection: React.FC<FeatureLooksSectionProps> = ({
         <div className="relative bg-[#ded9ce] border border-[#131313]/25 px-6 sm:px-12 py-10 md:py-14 overflow-hidden shadow-lg">
           
           {/* Subtle grid background pattern */}
-          <div className="absolute inset-0 bg-[linear-gradient(to_right,#13131308_1px,transparent_1px),linear-gradient(to_bottom,#13131308_1px,transparent_1px)] bg-[size:32px_32px] pointer-events-none" />
+          <div className="absolute inset-0 bg-[linear-gradient(to_right,#13131308_1px,transparent_1px),linear-gradient(to_bottom,#13131308_1px,transparent_1px)] bg-size-[32px_32px] pointer-events-none" />
 
           {/* Typography + Stage */}
-          <div className="relative z-10 flex flex-col md:flex-row items-center justify-between min-h-[340px] md:min-h-[400px]">
+          <div className="relative z-10 flex flex-col md:flex-row items-center justify-between min-h-85 md:min-h-100">
             
             {/* Left: FEATURE + cursive "Five Panel Tactel" */}
             <div className="relative text-center md:text-left z-20 mb-6 md:mb-0">
@@ -71,7 +73,7 @@ export const FeatureLooksSection: React.FC<FeatureLooksSectionProps> = ({
                     style={{ backgroundColor: color.hex }}
                   >
                     {selectedColorIndex === idx && (
-                      <Check className={`w-3.5 h-3.5 ${color.hex === '#131313' ? 'text-white' : 'text-[#131313]'}`} />
+                      <Check className={`w-3.5 h-3.5 ${DARK_SWATCH_HEXES.includes(color.hex) ? 'text-white' : 'text-[#131313]'}`} />
                     )}
                   </button>
                 ))}

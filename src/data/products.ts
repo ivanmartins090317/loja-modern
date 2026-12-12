@@ -92,6 +92,52 @@ export const PRODUCTS: Product[] = [
       'Peso ultraleve de apenas 58g com secagem rápida'
     ],
     inStock: true
+  },
+  {
+    id: 'five-panel-verde',
+    code: 'PRODUCT 05',
+    name: 'FIVE PANEL TACTEL VERDE',
+    subtitle: 'Verde Militar / Corda Náutica Branca',
+    price: 80,
+    originalPrice: 220,
+    category: 'Five Panel',
+    colorName: 'Olive Green',
+    colorHex: '#6F7A3A',
+    image: '/assets/crops/bone_logo_verde.jpg',
+    secondaryImage: '/assets/crops/bone_back_fexo.png',
+    badge: 'NOVA COR',
+    description: 'Verde oliva sofisticado no mesmo tactel crinkle leve e repelente à água do Five Panel MODERN.SURF. Logo orbital branco bordado e corda náutica branca trançada em contraste, para quem quer um visual urbano e discreto, do mar à cidade.',
+    specs: [
+      'Tactel 100% Poliamida Crinkle Hydro-Repellent',
+      'Corda náutica frontal branca trançada de alta densidade',
+      'Logo orbital MODERN em branco no painel frontal',
+      'Fecho traseiro em fita de nylon com fivela de engate em metal fosco',
+      'Peso ultraleve de apenas 58g com secagem rápida'
+    ],
+    inStock: true
+  },
+  {
+    id: 'five-panel-cinza',
+    code: 'PRODUCT 06',
+    name: 'FIVE PANEL TACTEL CINZA',
+    subtitle: 'Cinza Claro / Corda Náutica Grafite',
+    price: 80,
+    originalPrice: 220,
+    category: 'Five Panel',
+    colorName: 'Cinza',
+    colorHex: '#D4D4D1',
+    image: '/assets/crops/bone_logo_cinza.jpg',
+    secondaryImage: '/assets/crops/bone_back_fexo.png',
+    badge: 'NOVA COR',
+    description: 'Cinza claro minimalista no tactel crinkle de toque leve e secagem rápida. Logo orbital grafite e corda náutica trançada escura criam um contraste limpo e moderno, ideal para o dia a dia e para as sessões de surf.',
+    specs: [
+      'Tactel 100% Poliamida Crinkle Hydro-Repellent',
+      'Corda náutica frontal grafite trançada de alta densidade',
+      'Logo orbital MODERN em grafite no painel frontal',
+      'Fecho traseiro em fita de nylon com fivela de engate em metal fosco',
+      'Peso ultraleve de apenas 58g com secagem rápida'
+    ],
+    inStock: true
   }
 ];
 
@@ -132,6 +178,18 @@ export const COLORWAYS_LIST: ColorwayItem[] = [
     hex: '#E45826',
     label: 'ORANGE',
     image: '/assets/crops/bone_logo_orange.png'
+  },
+  {
+    name: 'Olive Green',
+    hex: '#6F7A3A',
+    label: 'VERDE',
+    image: '/assets/crops/bone_logo_verde.jpg'
+  },
+  {
+    name: 'Cinza',
+    hex: '#D4D4D1',
+    label: 'CINZA',
+    image: '/assets/crops/bone_logo_cinza.jpg'
   }
 ];
 

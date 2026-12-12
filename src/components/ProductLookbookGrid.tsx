@@ -26,12 +26,12 @@ export const ProductLookbookGrid: React.FC<ProductLookbookGridProps> = ({
           {/* Left Area (Top 3 Products + Bottom 2 Detail Cards) */}
           <div className="md:col-span-9 lg:col-span-10 flex flex-col gap-3 sm:gap-4">
             
-            {/* Top Row: Product Cards (4 Products) */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+            {/* Product Cards (6 Products: 2 linhas de 3 no desktop) */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
               {products.map((product) => (
                 <div
                   key={product.id}
-                  className="group relative bg-[#E9E6DE] rounded-none p-4 sm:p-5 lg:p-3.5 xl:p-5 flex flex-col justify-between min-h-[380px] sm:min-h-[400px] xl:min-h-[420px] border border-neutral-700/40 transition-all duration-300 hover:shadow-2xl"
+                  className="group relative bg-[#E9E6DE] rounded-none p-4 sm:p-5 lg:p-3.5 xl:p-5 flex flex-col justify-between min-h-95 sm:min-h-100 xl:min-h-105 border border-neutral-700/40 transition-all duration-300 hover:shadow-2xl"
                 >
                   {/* Card Header: / PRODUCT 01 */}
                   <div className="flex items-center justify-between z-10">
@@ -51,7 +51,7 @@ export const ProductLookbookGrid: React.FC<ProductLookbookGridProps> = ({
                     <img
                       src={product.image}
                       alt={product.name}
-                      className="w-44 h-44 sm:w-52 sm:h-52 lg:w-40 lg:h-40 xl:w-52 xl:h-52 object-contain filter contrast-105 drop-shadow-lg group-hover/img:scale-110 transition-transform duration-500"
+                      className="w-44 h-44 sm:w-52 sm:h-52 object-contain filter contrast-105 drop-shadow-lg group-hover/img:scale-110 transition-transform duration-500"
                     />
 
                     {/* Quick view hover pill */}
@@ -88,7 +88,7 @@ export const ProductLookbookGrid: React.FC<ProductLookbookGridProps> = ({
                       aria-label={`Adicionar ${product.name} à sacola`}
                       className="w-10 h-10 sm:w-11 sm:h-11 shrink-0 bg-[#EB450E] hover:bg-[#131313] text-white flex items-center justify-center transition-colors duration-200 cursor-pointer shadow-md active:scale-95"
                     >
-                      <ShoppingBag className="w-5 h-5 stroke-[2]" />
+                      <ShoppingBag className="w-5 h-5 stroke-2" />
                     </button>
                   </div>
                 </div>
@@ -101,7 +101,7 @@ export const ProductLookbookGrid: React.FC<ProductLookbookGridProps> = ({
               {/* / QUALITY Card (Macro Texture + MODERN Patch + White Cord) */}
               <div 
                 onClick={onOpenQualityModal}
-                className="sm:col-span-5 bg-[#E9E6DE] p-5 flex flex-col justify-between min-h-[220px] sm:min-h-[250px] border border-neutral-700/40 relative overflow-hidden group cursor-pointer hover:shadow-xl transition-all"
+                className="sm:col-span-5 bg-[#E9E6DE] p-5 flex flex-col justify-between min-h-55 sm:min-h-62.5 border border-neutral-700/40 relative overflow-hidden group cursor-pointer hover:shadow-xl transition-all"
               >
                 <div className="flex items-center justify-between z-10">
                   <span className="font-mono-code text-xs sm:text-sm font-bold tracking-[0.2em] text-[#131313] uppercase">
@@ -142,7 +142,7 @@ export const ProductLookbookGrid: React.FC<ProductLookbookGridProps> = ({
               {/* / LOOKBOOK Card (Ajuste Técnico & Fecho Traseiro) */}
               <div 
                 onClick={onOpenLookbook}
-                className="sm:col-span-7 bg-[#1c1c1c] text-white p-5 flex flex-col justify-between min-h-[220px] sm:min-h-[250px] border border-neutral-700 relative overflow-hidden group cursor-pointer hover:shadow-xl transition-all"
+                className="sm:col-span-7 bg-[#1c1c1c] text-white p-5 flex flex-col justify-between min-h-55 sm:min-h-62.5 border border-neutral-700 relative overflow-hidden group cursor-pointer hover:shadow-xl transition-all"
               >
                 {/* Background Image of strap and eyelet */}
                 <div className="absolute inset-0 flex">
@@ -157,7 +157,7 @@ export const ProductLookbookGrid: React.FC<ProductLookbookGridProps> = ({
                     className="w-1/2 h-full object-cover opacity-60 group-hover:opacity-85 transition-opacity"
                   />
                 </div>
-                <div className="absolute inset-0 bg-gradient-to-t from-neutral-950/90 via-neutral-950/50 to-neutral-950/40" />
+                <div className="absolute inset-0 bg-linear-to-t from-neutral-950/90 via-neutral-950/50 to-neutral-950/40" />
 
                 <div className="relative z-10 flex items-center justify-between">
                   <span className="font-mono-code text-xs sm:text-sm font-bold tracking-[0.2em] text-[#D3FE89] uppercase drop-shadow-md">
@@ -186,7 +186,7 @@ export const ProductLookbookGrid: React.FC<ProductLookbookGridProps> = ({
           </div>
 
           {/* Right Column: Giant Vertical "MODERN.SURF Five Panel" Banner */}
-          <div className="md:col-span-3 lg:col-span-2 bg-[#131313] flex flex-col items-center justify-between p-4 border border-neutral-700 relative overflow-hidden min-h-[340px] md:min-h-full">
+          <div className="md:col-span-3 lg:col-span-2 bg-[#131313] flex flex-col items-center justify-between p-4 border border-neutral-700 relative overflow-hidden min-h-85 md:min-h-full">
             {/* Subtle graphic background lines */}
             <div className="absolute inset-0 opacity-15 pointer-events-none flex flex-col justify-between py-4">
               <div className="border-b border-[#D3FE89]" />
